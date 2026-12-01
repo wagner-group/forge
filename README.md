@@ -66,7 +66,7 @@ effort, and the OpenAI Codex CLI, running GPT-5.6 Luna at `effort=none`.
 The 66 tasks in `dataset/` are derived from
 [Splunk Security Content](https://github.com/splunk/security_content) and
 [Splunk Attack Data](https://github.com/splunk/attack_data), both distributed
-under the Apache License 2.0, and are redistributed here. Tasks record its
+under the Apache License 2.0, and are redistributed here. Tasks record their
 upstream detection rule in `source.rule_source` when relevant.
 
 The log lines are not byte-identical to upstream. Hostnames and MITRE technique
